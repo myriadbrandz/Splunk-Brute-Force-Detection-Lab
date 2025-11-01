@@ -29,5 +29,4 @@ splunk-brute-force-detection-lab/
 1. Upload sample logs in `/data` into Splunk
 2. Run the queries from `queries.md`
 3. Build dashboards and alerts following documentation
-4. Add findings and screenshots to your portfolio!
 
